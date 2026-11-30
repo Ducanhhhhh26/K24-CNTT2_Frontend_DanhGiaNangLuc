@@ -2,7 +2,7 @@
   box-sizing: border-box;
 }
 
-toolbar {
+.toolbar {
   display: flex;
   justify-content: space-between;
   gap: 12px;
@@ -24,8 +24,8 @@ toolbar {
   color: #dc2626;
 }
 
-/* Áp d ng khi màn hình r ng t i đa 600px */
-ụ ộ ố body {
+/* Áp dụng khi màn hình rộng tối đa 600px */
+body {
   margin: 0;
   font-family: system-ui, sans-serif;
 }
@@ -162,11 +162,36 @@ button:disabled {
   margin: 16px 0;
 }
 
+.filters input,
+.filters select {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.filters input {
+  min-width: 240px;
+}
+
 .pagination {
   display: flex;
   gap: 12px;
   align-items: center;
   margin-top: 16px;
+}
+
+.pagination button {
+  padding: 6px 14px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 /* Mobile: mỗi sản phẩm là một thẻ */
@@ -209,5 +234,11 @@ button:disabled {
 
   .page-head {
     flex-wrap: wrap;
+  }
+
+  .filters input,
+  .filters select {
+    width: 100%;
+    min-width: 0;
   }
 }

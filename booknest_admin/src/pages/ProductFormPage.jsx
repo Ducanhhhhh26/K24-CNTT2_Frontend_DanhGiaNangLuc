@@ -10,7 +10,7 @@ function validate(f) {
     const e = {};
     const name = f.name.trim();
     if (name.length < 3 || name.length > 100) e.name = 'Tên phải từ 3 đến 100 ký tự';
-    if (!/^[A-Z]{3}-\d{4}$/.test(f.sku)) e.sku = 'SKU phải đúng dạng ABC-1234';
+    if (!/^[A-Z]{2}-\d{5}$/.test(f.sku)) e.sku = 'SKU phải đúng dạng AB-12345';
     if (!f.category) e.category = 'Vui lòng chọn danh mục';
     const price = Number(f.price);
     if (f.price.trim() === '' || !(price > 0)) e.price = 'Giá phải là số lớn hơn 0';
@@ -112,8 +112,8 @@ export default function ProductFormPage() {
                 </Field>
                 <Field name="status" label="Trạng thái" error={errors.status}>
                     <select id="status" name="status" value={form.status} onChange={handleChange}>
-                        <option value="active">Đang bán</option>
-                        <option value="inactive">Ngừng bán</option>
+                        <option value="active">Đang phát hành</option>
+                        <option value="inactive">Ngừng phát hành</option>
                     </select>
                 </Field>
 
