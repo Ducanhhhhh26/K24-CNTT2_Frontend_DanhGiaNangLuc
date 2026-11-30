@@ -8,7 +8,7 @@ export const categoryNames = {
 };
 
 const sampleProducts = [
-  { id: 1, name: 'Tiểu thuyết Mùa Gió Chướng', sku: 'VH-00001', category: 'novel', price: 135000, stock: 35, status: 'active', createdAt: '2026-07-01T09:00:00.000Z' },
+  { id: 1, name: 'Nghệ thuật thuyết trình', sku: 'VH-00001', category: 'novel', price: 135000, stock: 35, status: 'active', createdAt: '2026-07-01T09:00:00.000Z' },
   { id: 2, name: 'Truyện tranh Thám Tử Mèo', sku: 'TT-00002', category: 'comic', price: 85000, stock: 12, status: 'active', createdAt: '2026-07-01T18:00:00.000Z' },
   { id: 3, name: 'Quản lý thời gian hiệu quả', sku: 'KN-00003', category: 'skill', price: 108000, stock: 0, status: 'active', createdAt: '2026-07-02T03:00:00.000Z' },
   { id: 4, name: 'Khám phá vũ trụ', sku: 'KH-00004', category: 'science', price: 230000, stock: 6, status: 'active', createdAt: '2026-07-02T12:00:00.000Z' },
